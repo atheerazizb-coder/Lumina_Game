@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 62e8a6ac1e212724d951390b822449a8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3424170192547586119
+    second: LUMINA_Character_Transparent_0
+  - first:
+      213: 2021245000182813399
+    second: LUMINA_Character_Transparent_1
+  - first:
+      213: 6114694189494608526
+    second: LUMINA_Character_Transparent_2
+  - first:
+      213: -8740767568573303925
+    second: LUMINA_Character_Transparent_3
+  - first:
+      213: 3043595900400272384
+    second: LUMINA_Character_Transparent_4
+  - first:
+      213: 8508133071918350110
+    second: LUMINA_Character_Transparent_5
+  - first:
+      213: 1639053802029370167
+    second: LUMINA_Character_Transparent_6
+  - first:
+      213: -6733750360816878642
+    second: LUMINA_Character_Transparent_7
+  - first:
+      213: 597797872811696658
+    second: LUMINA_Character_Transparent_8
+  - first:
+      213: 615087335134522
+    second: LUMINA_Character_Transparent_9
+  - first:
+      213: -310030568030135744
+    second: LUMINA_Character_Transparent_10
+  - first:
+      213: 2218293683679707722
+    second: LUMINA_Character_Transparent_11
+  - first:
+      213: -1600121915987426077
+    second: LUMINA_Character_Transparent_12
+  - first:
+      213: 2482423280980198277
+    second: LUMINA_Character_Transparent_13
+  - first:
+      213: -648909102274283483
+    second: LUMINA_Character_Transparent_14
+  - first:
+      213: 5845043300752596657
+    second: LUMINA_Character_Transparent_15
+  - first:
+      213: 1903043082076831463
+    second: LUMINA_Character_Transparent_16
+  - first:
+      213: 2505280296629689773
+    second: LUMINA_Character_Transparent_17
+  - first:
+      213: 6618361825013340498
+    second: LUMINA_Character_Transparent_18
+  - first:
+      213: -9075058100393187517
+    second: LUMINA_Character_Transparent_19
+  - first:
+      213: -7162104470199059460
+    second: LUMINA_Character_Transparent_20
+  - first:
+      213: 892468755849369215
+    second: LUMINA_Character_Transparent_21
+  - first:
+      213: -5607342619764471345
+    second: LUMINA_Character_Transparent_22
+  - first:
+      213: -6528985163642208744
+    second: LUMINA_Character_Transparent_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_0
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 758
+        width: 170
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf58b61a57ea70d0800000000000000
+      internalID: -3424170192547586119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_1
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 759
+        width: 159
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d25eef5e97ec0c10800000000000000
+      internalID: 2021245000182813399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_2
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 759
+        width: 153
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82a8f2e7f1cbd450800000000000000
+      internalID: 6114694189494608526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_3
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 759
+        width: 152
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83feeaf43e82b680800000000000000
+      internalID: -8740767568573303925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_4
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 761
+        width: 152
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004813388560d3a20800000000000000
+      internalID: 3043595900400272384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_5
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 760
+        width: 149
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f327d63f5f21670800000000000000
+      internalID: 8508133071918350110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_6
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 514
+        width: 164
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73bc6b5bfb61fb610800000000000000
+      internalID: 1639053802029370167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_7
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 514
+        width: 160
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbf95949b9ec82a0800000000000000
+      internalID: -6733750360816878642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_8
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 514
+        width: 163
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212ec608ffdcb4800800000000000000
+      internalID: 597797872811696658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_9
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 517
+        width: 163
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35dd1e2b6f220000800000000000000
+      internalID: 615087335134522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_10
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 517
+        width: 158
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a1d0b47dc82bbf0800000000000000
+      internalID: -310030568030135744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_11
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 514
+        width: 158
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42c83f2a56f8ce10800000000000000
+      internalID: 2218293683679707722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_12
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 287
+        width: 190
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4804068993bc9e0800000000000000
+      internalID: -1600121915987426077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_13
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 290
+        width: 185
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5830cf452d6537220800000000000000
+      internalID: 2482423280980198277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_14
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 284
+        width: 180
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5287c6b0c9c9ef6f0800000000000000
+      internalID: -648909102274283483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_15
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 301
+        width: 178
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be9226e9e3cd1150800000000000000
+      internalID: 5845043300752596657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_16
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 284
+        width: 185
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee3473b997f86a10800000000000000
+      internalID: 1903043082076831463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_17
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 284
+        width: 188
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadd56ff72b84c220800000000000000
+      internalID: 2505280296629689773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_18
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 31
+        width: 169
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2591de6a30529db50800000000000000
+      internalID: 6618361825013340498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_19
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 41
+        width: 165
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347680a4dbaee0280800000000000000
+      internalID: -9075058100393187517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 72
+        width: 171
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb3c894ee71b9c90800000000000000
+      internalID: -7162104470199059460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_21
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 64
+        width: 166
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76598dda9fa26c00800000000000000
+      internalID: 892468755849369215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_22
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 36
+        width: 168
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9c707a897be22b0800000000000000
+      internalID: -5607342619764471345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LUMINA_Character_Transparent_23
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 31
+        width: 165
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e7f41f5926465a0800000000000000
+      internalID: -6528985163642208744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LUMINA_Character_Transparent_0: -3424170192547586119
+      LUMINA_Character_Transparent_1: 2021245000182813399
+      LUMINA_Character_Transparent_10: -310030568030135744
+      LUMINA_Character_Transparent_11: 2218293683679707722
+      LUMINA_Character_Transparent_12: -1600121915987426077
+      LUMINA_Character_Transparent_13: 2482423280980198277
+      LUMINA_Character_Transparent_14: -648909102274283483
+      LUMINA_Character_Transparent_15: 5845043300752596657
+      LUMINA_Character_Transparent_16: 1903043082076831463
+      LUMINA_Character_Transparent_17: 2505280296629689773
+      LUMINA_Character_Transparent_18: 6618361825013340498
+      LUMINA_Character_Transparent_19: -9075058100393187517
+      LUMINA_Character_Transparent_2: 6114694189494608526
+      LUMINA_Character_Transparent_20: -7162104470199059460
+      LUMINA_Character_Transparent_21: 892468755849369215
+      LUMINA_Character_Transparent_22: -5607342619764471345
+      LUMINA_Character_Transparent_23: -6528985163642208744
+      LUMINA_Character_Transparent_3: -8740767568573303925
+      LUMINA_Character_Transparent_4: 3043595900400272384
+      LUMINA_Character_Transparent_5: 8508133071918350110
+      LUMINA_Character_Transparent_6: 1639053802029370167
+      LUMINA_Character_Transparent_7: -6733750360816878642
+      LUMINA_Character_Transparent_8: 597797872811696658
+      LUMINA_Character_Transparent_9: 615087335134522
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

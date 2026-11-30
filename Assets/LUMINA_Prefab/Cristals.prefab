@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 7147450720627380052}
   - component: {fileID: 1252785739701203681}
   - component: {fileID: 7893976126311341613}
+  - component: {fileID: 3567821817841296880}
   m_Layer: 0
   m_Name: Cristals
   m_TagString: Untagged
@@ -172,3 +173,19 @@ MonoBehaviour:
     _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
     _objectReferences:
     - {fileID: 11400000, guid: 95b5b3289c35695419c4fa966f0d6ef0, type: 2}
+--- !u!114 &3567821817841296880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1551550324880520881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2fe5546f775c47d2820aa5e8a715f53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.VisualScripting.Flow::Unity.VisualScripting.ScriptMachine
+  _data:
+    _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
+    _objectReferences:
+    - {fileID: 11400000, guid: abedb3c89ec09ea4a9d97f79a4f8ff8f, type: 2}

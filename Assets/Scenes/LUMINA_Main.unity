@@ -3036,6 +3036,27 @@ Transform:
   - {fileID: 2017116971}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &775926908 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1551550324880520881, guid: efbafa7318efba24da36b955475af63d, type: 3}
+  m_PrefabInstance: {fileID: 8115685601825776919}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &775926914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 775926908}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2fe5546f775c47d2820aa5e8a715f53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.VisualScripting.Flow::Unity.VisualScripting.ScriptMachine
+  _data:
+    _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
+    _objectReferences:
+    - {fileID: 11400000, guid: abedb3c89ec09ea4a9d97f79a4f8ff8f, type: 2}
 --- !u!1 &780472654
 GameObject:
   m_ObjectHideFlags: 0
@@ -9039,6 +9060,7 @@ GameObject:
   - component: {fileID: 1219833385}
   - component: {fileID: 1219833384}
   - component: {fileID: 1219833383}
+  - component: {fileID: 1219833386}
   m_Layer: 0
   m_Name: crystal_health
   m_TagString: Untagged
@@ -9198,6 +9220,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.6948052, y: 0.91558444}
   m_EdgeRadius: 0
+--- !u!114 &1219833386
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1219833380}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2fe5546f775c47d2820aa5e8a715f53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.VisualScripting.Flow::Unity.VisualScripting.ScriptMachine
+  _data:
+    _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
+    _objectReferences:
+    - {fileID: 11400000, guid: abedb3c89ec09ea4a9d97f79a4f8ff8f, type: 2}
 --- !u!1 &1238773696
 GameObject:
   m_ObjectHideFlags: 0
@@ -11803,7 +11841,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1551550324880520881, guid: efbafa7318efba24da36b955475af63d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 775926914}
   m_SourcePrefab: {fileID: 100100000, guid: efbafa7318efba24da36b955475af63d, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
